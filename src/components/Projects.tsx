@@ -207,7 +207,7 @@ const PROJECTS: Project[] = [
       "Complete SEO architecture, structured metadata, and fast loading",
       "Direct client inquiry management via Supabase database integration",
     ],
-    websiteUrl: "https://escalierconsulting.vercel.app",
+    websiteUrl: "https://escalierconsulting.tn",
     caseStudy: {
       problem:
         "The consulting firm required a trustworthy corporate platform with a private admin area to manage inquiries and content without technical assistance.",
